@@ -115,6 +115,25 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
         ? 'text-[clamp(2.25rem,4.4vw,3.5rem)]'
         : 'text-[clamp(2.5rem,4.8vw,3.75rem)]';
 
+  const learnMoreCta = externalUrl ? (
+    <a
+      href={externalUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center justify-center rounded-full border-2 border-[#111111] px-[22px] py-[6px] text-[16px] font-medium leading-[1.75] text-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
+    >
+      Learn more
+    </a>
+  ) : (
+    <button
+      type="button"
+      onClick={onLearnMore}
+      className="inline-flex items-center justify-center rounded-full border-2 border-[#111111] px-[22px] py-[6px] text-[16px] font-medium leading-[1.75] text-[#111111] hover:bg-[#111111] hover:text-white transition-colors cursor-pointer"
+    >
+      Learn more
+    </button>
+  );
+
   return (
     <>
       <main className="min-h-screen bg-white pt-[100px] pb-24 px-6 sm:px-8">
@@ -205,27 +224,8 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
                   </section>
                 )}
 
-                {/* CTA Button */}
-                <div>
-                  {externalUrl ? (
-                    <a
-                      href={externalUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center rounded-full border-2 border-[#111111] px-[22px] py-[6px] text-[16px] font-medium leading-[1.75] text-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
-                    >
-                      Learn more
-                    </a>
-                  ) : (
-                    <button
-                      type="button"
-                      onClick={onLearnMore}
-                      className="inline-flex items-center justify-center rounded-full border-2 border-[#111111] px-[22px] py-[6px] text-[16px] font-medium leading-[1.75] text-[#111111] hover:bg-[#111111] hover:text-white transition-colors cursor-pointer"
-                    >
-                      Learn more
-                    </button>
-                  )}
-                </div>
+                {/* CTA Button (Desktop: under Brief; Mobile: rendered below Keyword) */}
+                <div className="hidden md:block">{learnMoreCta}</div>
               </div>
 
               {/* Right Column: Meta Grid + Keywords + Partner Logos */}
@@ -299,6 +299,9 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
                     ))}
                   </div>
                 )}
+
+                {/* CTA Button (Mobile: placed below Keyword & partner logos) */}
+                <div className="md:hidden">{learnMoreCta}</div>
               </div>
             </div>
           </div>
