@@ -7,17 +7,17 @@ const LINE_2 = 'I am grateful for your guidance, support and kindness.';
 
 const thanksNames: string[] = thanksNamesData as string[];
 
-const INTRO_CHAR_MS = 22;
-const PAUSE_MS = 400;
+const INTRO_CHAR_MS = 45;
+const PAUSE_MS = 650;
 const LINE_1_END = LINE_1.length * INTRO_CHAR_MS;
 const LINE_2_START = LINE_1_END + PAUSE_MS;
 const LINE_2_END = LINE_2_START + LINE_2.length * INTRO_CHAR_MS;
-const GRID_START = LINE_2_END + 120;
+const GRID_START = LINE_2_END + 300;
 
-// Deterministic organic stagger (0–120ms) and pacing (~1.2s total for all 40 names)
+// Deterministic organic stagger (0–240ms) and deliberate pacing (~2.2s total for all 40 names)
 const NAME_SCHEDULES = thanksNames.map((name, idx) => {
-  const staggerMs = (idx * 37 + 19) % 121;
-  const durationMs = Math.max(550, Math.min(1080, name.length * 60));
+  const staggerMs = (idx * 53 + 29) % 241;
+  const durationMs = Math.max(1050, Math.min(2000, name.length * 115));
   return { name, staggerMs, durationMs };
 });
 
