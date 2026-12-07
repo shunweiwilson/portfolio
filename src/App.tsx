@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Menu, X, ArrowLeft, ArrowRight } from 'lucide-react';
 import AddProject from './AddProject';
+import { FooterCredits } from './CompactFooter';
 import { ProjectPage, getProjectSlug, resolveProjectRoute } from './ProjectPage';
 import { ThanksPage } from './ThanksPage';
 import projectsData from './data/projects.json';
@@ -581,12 +582,6 @@ const clientData = [
 ];
 
 function Footer({ onOpenThanks }: { onOpenThanks: () => void }) {
-  const handleThanksClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-    e.preventDefault();
-    onOpenThanks();
-  };
-
   return (
     <footer id="about" className="bg-[#111111] text-white pt-24 pb-12 px-6 scroll-mt-[68px]">
       <div className="max-w-[2560px] mx-auto 2xl:px-12">
@@ -680,13 +675,10 @@ function Footer({ onOpenThanks }: { onOpenThanks: () => void }) {
         </FadeUp>
         
         {/* Credits */}
-        <div className="text-[#aaaaaa] text-base mb-0 flex flex-wrap items-center gap-x-2 gap-y-1">
-          <a href="mailto:shunweiwilson@gmail.com" className="link-underline hover:text-white transition-colors">shunweiwilson@gmail.com</a>
-          <span aria-hidden="true">|</span>
-          <a href="https://www.linkedin.com/in/shunweiwilson/" target="_blank" rel="noopener noreferrer" className="link-underline hover:text-white transition-colors">LinkedIn</a>
-          <span aria-hidden="true">|</span>
-          <a href="/thanks" onClick={handleThanksClick} className="link-underline hover:text-white transition-colors">Special Thanks</a>
-        </div>
+        <FooterCredits
+          onOpenThanks={onOpenThanks}
+          className="text-[#aaaaaa] text-base mb-0 flex flex-wrap items-center gap-x-2 gap-y-1"
+        />
       </div>
     </footer>
   );
