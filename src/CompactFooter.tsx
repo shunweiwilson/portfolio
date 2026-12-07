@@ -67,8 +67,13 @@ export const SanFranciscoClock: React.FC = () => {
   }, []);
 
   return (
-    <span className="inline-flex items-baseline gap-1.5 whitespace-nowrap">
-      <span>San Francisco, CA</span>
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=San+Francisco%2C+CA"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="link-underline hover:text-white transition-colors inline-flex items-baseline gap-1.5 whitespace-nowrap"
+    >
+      <span>San Francisco, CA,</span>
       <span className="tabular-nums">
         {time.hour}
         <span aria-hidden="true" className="motion-safe:animate-clock-colon">
@@ -76,8 +81,8 @@ export const SanFranciscoClock: React.FC = () => {
         </span>
         {time.minute} {time.dayPeriod}
       </span>
-      <span>{time.offset}</span>
-    </span>
+      <span>({time.offset})</span>
+    </a>
   );
 };
 
