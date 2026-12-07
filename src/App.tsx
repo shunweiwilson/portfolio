@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Menu, X, ArrowLeft, ArrowRight } from 'lucide-react';
 import AddProject from './AddProject';
+import { ProjectPage, getProjectSlug, resolveProjectRoute } from './ProjectPage';
 import projectsData from './data/projects.json';
 
 // --- Shared Reusable Components ---
@@ -50,7 +51,13 @@ const FadeUp: React.FC<FadeUpProps> = ({ children, delay = 0, className = "" }) 
 
 // --- Page Sections ---
 
-function Header() {
+function Header({
+  isSubpage = false,
+  onNavigateHome,
+}: {
+  isSubpage?: boolean;
+  onNavigateHome?: (sectionHash?: string) => void;
+}) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   // Prevent body scroll when mobile menu is open
@@ -62,20 +69,34 @@ function Header() {
     }
   }, [isMenuOpen]);
 
+  const handleNavClick = (sectionHash?: string) => (e: React.MouseEvent<HTMLAnchorElement>) => {
+    setIsMenuOpen(false);
+    if (!onNavigateHome) return;
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    if (isSubpage || !sectionHash) {
+      e.preventDefault();
+      onNavigateHome(sectionHash);
+    }
+  };
+
   return (
     <>
       <nav className="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-sm px-6 py-5 transition-all duration-300">
         <div className="max-w-[2560px] mx-auto w-full flex items-center justify-between 2xl:px-12">
-          <a href="/" className="text-xl tracking-tight z-50 relative font-normal flex items-center gap-2">
+          <a
+            href="/"
+            onClick={handleNavClick()}
+            className="text-xl tracking-tight z-50 relative font-normal flex items-center gap-2"
+          >
             <span className="w-5 h-5 bg-yellow-400 rounded-full inline-block"></span>
             Wilson Wu
           </a>
           
           {/* Desktop Menu */}
           <div className="hidden md:flex gap-8 items-center text-xl tracking-tight font-normal">
-            <a href="#portfolio" className="link-underline transition-opacity">Featured</a>
-            <a href="#more" className="link-underline transition-opacity">Beyond</a>
-            <a href="#about" className="link-underline transition-opacity">About</a>
+            <a href={isSubpage ? '/#portfolio' : '#portfolio'} onClick={handleNavClick('#portfolio')} className="link-underline transition-opacity">Featured</a>
+            <a href={isSubpage ? '/#more' : '#more'} onClick={handleNavClick('#more')} className="link-underline transition-opacity">Beyond</a>
+            <a href={isSubpage ? '/#about' : '#about'} onClick={handleNavClick('#about')} className="link-underline transition-opacity">About</a>
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -95,9 +116,9 @@ function Header() {
           isMenuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
       >
-        <a href="#portfolio" onClick={() => setIsMenuOpen(false)} className="text-[clamp(2.5rem,5vw,4.5rem)] tracking-[-0.03em] link-underline transition-opacity w-fit">Featured</a>
-        <a href="#more" onClick={() => setIsMenuOpen(false)} className="text-[clamp(2.5rem,5vw,4.5rem)] tracking-[-0.03em] link-underline transition-opacity w-fit">Beyond</a>
-        <a href="#about" onClick={() => setIsMenuOpen(false)} className="text-[clamp(2.5rem,5vw,4.5rem)] tracking-[-0.03em] link-underline transition-opacity w-fit">About</a>
+        <a href={isSubpage ? '/#portfolio' : '#portfolio'} onClick={handleNavClick('#portfolio')} className="text-[clamp(2.5rem,5vw,4.5rem)] tracking-[-0.03em] link-underline transition-opacity w-fit">Featured</a>
+        <a href={isSubpage ? '/#more' : '#more'} onClick={handleNavClick('#more')} className="text-[clamp(2.5rem,5vw,4.5rem)] tracking-[-0.03em] link-underline transition-opacity w-fit">Beyond</a>
+        <a href={isSubpage ? '/#about' : '#about'} onClick={handleNavClick('#about')} className="text-[clamp(2.5rem,5vw,4.5rem)] tracking-[-0.03em] link-underline transition-opacity w-fit">About</a>
       </div>
     </>
   );
@@ -196,24 +217,22 @@ const featuredProjects = visibleProjects.slice(0, FEATURED_COUNT).map((project) 
 }));
 
 /**
- * Props for a card's clickable areas. A card with a link behaves like a real
- * link (new tab, middle-click, "copy link address" all work); without one it
- * falls back to the password modal. Non-http schemes are ignored so a bad value
- * in the data file can never become a javascript: href.
+ * Props for a project card's clickable areas. Every card links to its
+ * dedicated /project/<slug> subpage using a real <a href> (so Cmd-click,
+ * middle-click, and "copy link address" all work natively), while plain
+ * left-clicks transition smoothly in the same tab.
  */
 const cardLinkProps = (
-  url: string | undefined,
-  openModal: () => void,
-): React.ComponentProps<'a'> =>
-  url && /^https?:\/\//i.test(url)
-    ? { href: url, target: '_blank', rel: 'noopener noreferrer' }
-    : {
-        href: '#',
-        onClick: (e: React.MouseEvent) => {
-          e.preventDefault();
-          openModal();
-        },
-      };
+  slug: string,
+  onOpenProject: (slug: string) => void,
+): React.ComponentProps<'a'> => ({
+  href: `/project/${slug}`,
+  onClick: (e: React.MouseEvent) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    onOpenProject(slug);
+  },
+});
 
 export interface PasswordPromptData {
   title: string;
@@ -223,7 +242,7 @@ export interface PasswordPromptData {
   useTitleForModal?: boolean;
 }
 
-function Projects({ onProjectClick }: { onProjectClick: (data: PasswordPromptData) => void }) {
+function Projects({ onOpenProject }: { onOpenProject: (slug: string) => void }) {
   return (
     <section id="portfolio" className="pt-12 pb-24 px-6 border-t border-[#111111] scroll-mt-[68px]" data-debug-pt="Portfolio Wrapper TopPad" data-debug-pb="Portfolio Wrapper BtmPad">
       <div className="max-w-[2560px] mx-auto 2xl:px-12">
@@ -242,9 +261,7 @@ function Projects({ onProjectClick }: { onProjectClick: (data: PasswordPromptDat
             data-debug-gap="Grid Inner Gap" 
           >
             {featuredProjects.map((project, idx) => {
-              const linkProps = cardLinkProps(project.url, () =>
-                onProjectClick({ title: project.title, desc: project.desc, img: project.img, rankIndex: idx, useTitleForModal: true }),
-              );
+              const linkProps = cardLinkProps(getProjectSlug(project.id), onOpenProject);
               return (
               <div 
                 key={project.id} 
@@ -299,6 +316,7 @@ function Projects({ onProjectClick }: { onProjectClick: (data: PasswordPromptDat
 }
 
 export interface ExploreItem {
+  id: string;
   title: string;
   /** Bold lead-in of the description (usually the project or client name). */
   subtitle: string;
@@ -307,12 +325,13 @@ export interface ExploreItem {
   lines: string[];
   chips: string[];
   img: string;
-  /** Optional external link; see cardLinkProps. */
+  /** Optional external link; used by Learn more on the project subpage. */
   url?: string;
 }
 
 // Source of truth for this section. The hidden #edit tool reads and writes this file.
 const explores: ExploreItem[] = visibleProjects.slice(FEATURED_COUNT).map((project) => ({
+  id: project.id,
   ...project.explore,
   chips: project.chips,
   img: project.img,
@@ -371,7 +390,7 @@ const extractPlaintext = (node: React.ReactNode): string => {
   return '';
 };
 
-function Explore({ onProjectClick }: { onProjectClick: (data: PasswordPromptData) => void }) {
+function Explore({ onOpenProject }: { onOpenProject: (slug: string) => void }) {
   const { variants: variantCount, stagger } = readPreviewFlags();
   const [hoveredTitle, setHoveredTitle] = useState<string | null>(null);
   const [visibleCount, setVisibleCount] = useState(4);
@@ -436,9 +455,7 @@ function Explore({ onProjectClick }: { onProjectClick: (data: PasswordPromptData
                         ? (rowInColumn + colIdx) % variantCount
                         : item.rankIndex % variantCount;
                   const desc = renderExploreDesc(item);
-                  const linkProps = cardLinkProps(item.url, () =>
-                    onProjectClick({ title: item.title, desc, img: item.img, rankIndex: item.rankIndex }),
-                  );
+                  const linkProps = cardLinkProps(getProjectSlug(item.id), onOpenProject);
               
               const TagsBlock = (
                 <div className="flex flex-wrap items-center gap-1 mb-4">
@@ -1000,11 +1017,17 @@ export default function App() {
   const [isMeasuring, setIsMeasuring] = useState(false);
   const [passwordPromptData, setPasswordPromptData] = useState<PasswordPromptData | null>(null);
   const [hash, setHash] = useState(() => (typeof window !== 'undefined' ? window.location.hash : ''));
+  const [pathname, setPathname] = useState(() =>
+    typeof window !== 'undefined' ? window.location.pathname : '/',
+  );
+  const cameFromHomeRef = useRef(false);
+  const homeScrollYRef = useRef<number | null>(null);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setIsMeasuring(false);
+        setPasswordPromptData(null);
       }
     };
     window.addEventListener('keydown', handleKeyDown);
@@ -1015,9 +1038,92 @@ export default function App() {
   // #add is the old name, kept working so existing bookmarks still open it.
   useEffect(() => {
     const handleHashChange = () => setHash(window.location.hash);
+    const handlePopState = () => {
+      setPathname(window.location.pathname);
+      setHash(window.location.hash);
+      setPasswordPromptData(null);
+      if (window.location.pathname === '/' && homeScrollYRef.current !== null) {
+        const y = homeScrollYRef.current;
+        homeScrollYRef.current = null;
+        requestAnimationFrame(() => window.scrollTo({ top: y, behavior: 'auto' }));
+      }
+    };
     window.addEventListener('hashchange', handleHashChange);
-    return () => window.removeEventListener('hashchange', handleHashChange);
+    window.addEventListener('popstate', handlePopState);
+    return () => {
+      window.removeEventListener('hashchange', handleHashChange);
+      window.removeEventListener('popstate', handlePopState);
+    };
   }, []);
+
+  const projectRouteMatch = pathname.match(/^\/project\/([^/]+)\/?$/i);
+  const resolvedProject = projectRouteMatch
+    ? resolveProjectRoute(projectRouteMatch[1], allProjects)
+    : null;
+  const isProjectRoute = Boolean(projectRouteMatch);
+
+  // Canonicalize legacy full-ID URLs (e.g. /project/quo-anonymous-std-ai-consultant -> /project/quo)
+  useEffect(() => {
+    if (resolvedProject && projectRouteMatch) {
+      const canonicalPath = `/project/${resolvedProject.canonicalSlug}`;
+      if (window.location.pathname !== canonicalPath) {
+        window.history.replaceState(null, '', canonicalPath + window.location.hash);
+        setPathname(canonicalPath);
+      }
+    }
+  }, [resolvedProject, projectRouteMatch]);
+
+  // Keep browser tab title aligned with active view
+  useEffect(() => {
+    if (resolvedProject) {
+      document.title = `${resolvedProject.page.title} | Wilson Wu`;
+    } else {
+      document.title = 'Wilson Wu | Design';
+    }
+  }, [resolvedProject]);
+
+  const openProject = (slug: string) => {
+    cameFromHomeRef.current = true;
+    homeScrollYRef.current = window.scrollY;
+    const nextPath = `/project/${slug}`;
+    window.history.pushState({ fromHome: true }, '', nextPath);
+    setPathname(nextPath);
+    setHash('');
+    setPasswordPromptData(null);
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
+  const navigateHome = (sectionHash?: string) => {
+    const targetUrl = sectionHash ? `/${sectionHash}` : '/';
+    window.history.pushState(null, '', targetUrl);
+    setPathname('/');
+    setHash(sectionHash || '');
+    setPasswordPromptData(null);
+    if (sectionHash) {
+      const targetId = sectionHash.replace(/^#/, '');
+      requestAnimationFrame(() => {
+        document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth' });
+      });
+    } else {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  };
+
+  const handleBackFromProject = () => {
+    if (cameFromHomeRef.current && window.history.length > 1) {
+      cameFromHomeRef.current = false;
+      window.history.back();
+      return;
+    }
+    navigateHome();
+  };
+
+  const toggleDebug = () => {
+    setIsDebug((prev) => {
+      if (prev) setIsMeasuring(false);
+      return !prev;
+    });
+  };
 
   if (hash === '#edit' || hash === '#add') {
     return <AddProject />;
@@ -1048,19 +1154,58 @@ export default function App() {
       )}
 
       {isMeasuring && <RulerOverlay />}
-      
-      <Header />
-      <main className="min-h-screen">
-        <Hero />
-        <Projects onProjectClick={setPasswordPromptData} />
-        <Explore onProjectClick={setPasswordPromptData} />
-      </main>
-      <Footer onSecretClick={() => {
-        setIsDebug(prev => {
-          if (prev) setIsMeasuring(false);
-          return !prev;
-        });
-      }} />
+
+      <Header isSubpage={isProjectRoute} onNavigateHome={navigateHome} />
+
+      {resolvedProject ? (
+        <ProjectPage
+          project={resolvedProject.project}
+          page={resolvedProject.page}
+          onBack={handleBackFromProject}
+          onLearnMore={() =>
+            setPasswordPromptData({
+              title: resolvedProject.page.title,
+              desc: resolvedProject.page.subtitle,
+              img: resolvedProject.page.heroImg || resolvedProject.project.img,
+              rankIndex: 0,
+              useTitleForModal: true,
+            })
+          }
+          onSecretClick={toggleDebug}
+        />
+      ) : isProjectRoute ? (
+        <main className="min-h-[70vh] pt-[120px] pb-24 px-6 sm:px-8 flex items-center justify-center">
+          <div className="max-w-md text-center flex flex-col items-center gap-6">
+            <h1 className="text-4xl font-normal tracking-[-0.02em] text-[#111111]">
+              Project not found
+            </h1>
+            <p className="text-base text-[#333333] leading-[1.6]">
+              The project page you're looking for doesn't exist or has moved.
+            </p>
+            <a
+              href="/"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                  e.preventDefault();
+                  navigateHome();
+                }
+              }}
+              className="inline-flex items-center justify-center rounded-full border-2 border-[#111111] px-6 py-2 text-base font-medium text-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
+            >
+              ← Back to portfolio
+            </a>
+          </div>
+        </main>
+      ) : (
+        <>
+          <main className="min-h-screen">
+            <Hero />
+            <Projects onOpenProject={openProject} />
+            <Explore onOpenProject={openProject} />
+          </main>
+          <Footer onSecretClick={toggleDebug} />
+        </>
+      )}
 
       {/* Floating Debug Tools Container */}
       <div className="debug-ui-ignore debug-ui-ignore-click fixed bottom-6 right-6 z-[999] flex gap-3">
@@ -1140,7 +1285,13 @@ export default function App() {
 
             <a 
               href="#contact" 
-              onClick={() => { setPasswordPromptData(null); }} 
+              onClick={(e) => {
+                e.preventDefault();
+                setPasswordPromptData(null);
+                requestAnimationFrame(() => {
+                  document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                });
+              }} 
               className="w-full flex items-center justify-center bg-white text-[#111111] border border-[#111111] rounded-full py-3 px-5 font-medium uppercase tracking-wide text-xs sm:text-sm hover:bg-[#111111] hover:text-white transition-colors"
             >
               Don't have the password? Let's chat

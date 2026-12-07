@@ -1,0 +1,1281 @@
+[
+  {
+    "id": "living-room-youtube-on-tv",
+    "slug": "youtube-tv",
+    "title": "YouTube on TV",
+    "subtitle": "YouTube Living Room UX · Google",
+    "tagline": "Design innovation for the largest screen at home",
+    "challenge": "Design innovation for the largest screen at home",
+    "challengeLines": [
+      "Design innovation for the",
+      "largest screen at home"
+    ],
+    "brief": [
+      "As an Interaction lead on YouTube Living Room UX at Google, I focus on advancing the television viewing experience—bridging lean-back comfort with the next wave of intuitive TV interactivity across the largest screen in the home.",
+      "Working across multidisciplinary product, engineering, and research teams, I shape scalable watch and player interaction patterns, remote-first navigation, and community-driven living room experiences reaching viewers globally.",
+      "Due to confidentiality around active YouTube Living Room work, full case studies and interactive prototypes are shared upon request."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "YouTube CoreX Team",
+          "and collaborating verticals XFN"
+        ]
+      },
+      {
+        "label": "Special Credited",
+        "items": [
+          "Joe Hines",
+          "Will Bates",
+          "Morgan Duffy"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "2024 – Present"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Interaction Design Lead",
+          "UX Engineering",
+          "UX Strategy",
+          "Design Systems",
+          "Prototyping"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "YouTube",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/youtube.png"
+      }
+    ]
+  },
+  {
+    "id": "verily-retinal-camera",
+    "slug": "verily-retinal-camera",
+    "title": "Verily Retinal Camera",
+    "subtitle": "Retinal Screening Service",
+    "tagline": "Prevent blindness by re-imagining retinal screening services",
+    "challenge": "Prevent blindness by re-imagining retinal screening services",
+    "challengeLines": [
+      "Prevent blindness by re-imagining",
+      "retinal screening services"
+    ],
+    "brief": [
+      "As the team's founding UX designer—joining when the camera was a circuit board, lens, and command UI—I steered product strategy and led end-to-end physical and digital interaction design across the Verily Retinal Camera, 13-inch touchscreen Operator UI, diopter focus knob, patient guidance videos, and out-of-box setup.",
+      "Collaborating with ID, UXR, HFE, Content, PM, clinicians, legal, regulatory, and HW/SW engineering, I reframed 'we need a camera UI' into a holistic service blueprint—running 17+ usability studies with 105+ operators and 50+ patients across 15+ high-fidelity prototypes, plus a novel product-separation approach for regulated medical software.",
+      "Achieved 100% lay-user operator screening completion in FDA summative testing, 2 FDA clearances, 15+ deployed sites, 3 patents filed, and 7 design awards including Fast Company Innovation by Design (2023), IDSA IDEA Bronze & People's Choice (2023), IxDA Shortlist (2024), and 2 Google GUXIES Awards (2024)."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Verily (Google Life Science)",
+          "Life Science Portfolio",
+          "Medical Device Team"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "2021 – 2024",
+          "Launched Oct 2022"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Device UX Lead (Founding UX)",
+          "Hardware + Software UX",
+          "Service Blueprint & IA",
+          "OOBE & Patient Guidance Video",
+          "FDA Summative Validation"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "Verily",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/verily_color.png"
+      }
+    ]
+  },
+  {
+    "id": "quo-anonymous-std-ai-consultant",
+    "slug": "quo",
+    "title": "Quo.",
+    "subtitle": "STD Consulting Chatbot",
+    "tagline": "How can we use AI to make healthcare better for humans?",
+    "challenge": "STDs take a heavier toll on certain populations and communities, in particular, youth. However, social stigmas create obstacles for them seeking assistance.",
+    "challengeLines": [
+      "STDs take a heavier toll on certain",
+      "populations and communities, in particular,",
+      "youth. However, social stigmas create",
+      "obstacles for them seeking assistance."
+    ],
+    "brief": [
+      "Quo is an STDs Consulting Service Chatbot designed to tackle the issue of delayed medical support to young potential STDs patients. We offer an approachable, A.I. powered chatbot that can do an instant risk evaluation with Step by Step guidance on dealing with STDs.",
+      "Using the power of image recognition and chatbot consulting, we can provide diagnosis and medical referrals. Also, the Instructor provides medical resources such as a review system for clinics and putting patients in touch with an emotional support group. The product was developed with extreme privacy measures to ensure our user's privacy is safe and sound."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "HTC DeepQ AI Platform",
+          "Medical Application Team"
+        ]
+      },
+      {
+        "label": "Special Credited",
+        "items": [
+          "Young-wei Huang",
+          "LuLu Yang"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "June 2019"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Research",
+          "Design Strategy",
+          "User Experience Design",
+          "User Interface Design",
+          "Infographic",
+          "Prototyping"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "HTC",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/htc.png"
+      },
+      {
+        "alt": "DeepQ AI Platform",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/deepq.png"
+      }
+    ]
+  },
+  {
+    "id": "eldernext-muscle-training-wearables",
+    "slug": "eldernext",
+    "title": "Eldernext",
+    "subtitle": "Wearable Muscle Training System",
+    "tagline": "Prevent the elders from the vicious circle of Sarcopenia.",
+    "challenge": "Prevent the elders from the vicious circle of Sarcopenia.",
+    "challengeLines": [
+      "Prevent the elders from the",
+      "vicious circle of Sarcopenia."
+    ],
+    "brief": [
+      "Eldernext is an integrated Wearable Device + Mobile Application system developed with CviLux Group to tackle muscle degradation in middle-aged and older adults, offering an approachable home-based lower-limb strength training proposition to prevent the vicious circle of Sarcopenia.",
+      "Grounded in secondary research, expert interviews with physicians at National Taiwan University College of Medicine, and consultations with physiotherapists and fitness coaches, we designed an easy-to-learn, low-equipment exercise program tailored for adults in their 50s and beyond.",
+      "Smart wearable sensors detect muscle contraction, movement trajectory, and joint position while the app guides breathing and pauses automatically to prompt correct posture and avoid injury—auto-tuning training sessions from gathered data. Winner of the 2018 YODEX Designer Venture Challenge Bronze Award."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "CviLiux Group, Innovation UX",
+          "YODEX Venture Challenge"
+        ]
+      },
+      {
+        "label": "Special Credited",
+        "items": [
+          "Megan Chang"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "May 2018"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Research",
+          "User Experience Design",
+          "User Interface",
+          "Infographic",
+          "Prototyping",
+          "3D Modeling",
+          "Concept Video"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "YODEX Bronze Award",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/yodex.png"
+      }
+    ]
+  },
+  {
+    "id": "verily-study-watch",
+    "slug": "verily-study-watch",
+    "title": "Verily Study Watch",
+    "subtitle": "Clinical-Grade Wearable & Companion Ecosystem",
+    "tagline": "First-ever FDA approved clinical-grade watch to monitor atrial fibrillation in the US",
+    "challenge": "First-ever FDA approved clinical-grade watch to monitor atrial fibrillation in the US",
+    "challengeLines": [
+      "First-ever FDA approved",
+      "clinical-grade watch to monitor",
+      "atrial fibrillation in the US"
+    ],
+    "brief": [
+      "Verily Study Watch enables clinical researchers and physicians to gather clinical-grade, real-time health data from participants over extended periods. As key UX lead across three workstreams—the iRhythm / Zio Watch App, Wi-Fi Connectivity Companion App, and Study Watch Compliance Dashboard—I built the companion mobile app from scratch.",
+      "Steering alignment across separate hardware, firmware, packaging, and external iRhythm teams, I adopted a modular UI architecture for future device integration, resolved 30+ blocking setup usability issues, redesigned the first-7-day adherence and gauge-chart home experience, and crafted custom onboarding illustrations and animations.",
+      "In UXR studies, 100% of participants across age groups successfully set up the watch—enabling Verily to secure its 3rd FDA 510(k) clearance for the first-ever clinical-grade watch to monitor atrial fibrillation in the United States."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Verily (Google Life Science)",
+          "Life Science Portfolio",
+          "Medical Device Team"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "2022 – 2024",
+          "(Launched Feb 2024)"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Companion Mobile App UX Lead",
+          "Hardware + Software Onboarding",
+          "Compliance Dashboard Strategy",
+          "iRhythm Partnership UX",
+          "Illustrations & Motion"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "Verily",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/verily_color.png"
+      }
+    ]
+  },
+  {
+    "id": "eli-lily-automated-insulin-delivery-syst",
+    "slug": "eli-lilly",
+    "title": "Automated Insulin Delivery System",
+    "subtitle": "Connected Diabetes Solution · Dubberly Design Office",
+    "tagline": "Use system-modeling to address complex challenges",
+    "challenge": "Use system-modeling to address complex challenges",
+    "challengeLines": [
+      "Use system-modeling to address",
+      "complex challenges"
+    ],
+    "brief": [
+      "As an Interaction Designer and UX Strategist at Dubberly Design Office, I collaborated directly with Eli Lilly's internal User Lab researchers and physicians as the pharmaceutical leader expanded into connected diabetes management uniting CGMs, automated insulin pumps, and mobile apps.",
+      "Because medical product cycles take 7–8 years across cross-functional specialists with divergent acronyms and clinical mental models, I led design research and system modeling to map the end-to-end progression of diabetes care—from prediabetes and manual insulin pens through semi-automated pumps toward a closed-loop bionic pancreas.",
+      "These shared progression and system models enabled UX designers, physicians, hardware and software developers, marketing, and external partners to compare mental models and evaluate algorithm and product ecosystem opportunities together."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team / Client",
+        "items": [
+          "Dubberly Design Office",
+          "Eli Lilly User Lab & Physicians"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "2020 – 2021"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Interaction Design",
+          "UX Strategy",
+          "System Modeling",
+          "Design Research",
+          "Concept Mapping"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "Eli Lilly",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/lilly.png"
+      },
+      {
+        "alt": "Dubberly Design Office",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/ddo.png"
+      }
+    ]
+  },
+  {
+    "id": "trend-micro-official-website-visual-refr",
+    "slug": "tm-com",
+    "title": "TM.com",
+    "subtitle": "Trend Micro Official Website Visual Refreshment",
+    "tagline": "The next generation of cyber security",
+    "challenge": "The next generation of cyber security",
+    "challengeLines": [
+      "The next generation of",
+      "cyber security"
+    ],
+    "brief": [
+      "As a UI Designer in Trend Micro's Taipei Human Interface Engineering (Consumer Division), I partnered with Kev Chang to refresh the visual identity and user experience of Trend Micro's global official website (TM.com).",
+      "I planned and facilitated a heuristic evaluation workshop with 15 designers across the department to audit existing user flows, identify usability bottlenecks, and align on structural improvements across consumer product pages.",
+      "Following the audit, we modified the UI architecture and refreshed the visual branding language across multiple flagship consumer security pages—modernizing how Trend Micro communicates cybersecurity protection to global users."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Trend Micro Inc.",
+          "Human Interface Engineering",
+          "Department"
+        ]
+      },
+      {
+        "label": "Special Credits",
+        "items": [
+          "Kev Chang"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "June 2019"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Visual Design",
+          "User Interface Design",
+          "Research",
+          "Design Strategy",
+          "Heuristic Evaluation"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "Trend Micro",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/trend_micro.png"
+      }
+    ]
+  },
+  {
+    "id": "lumi-by-pampers-google-p-g",
+    "slug": "lumi",
+    "title": "Lumi by Pampers",
+    "subtitle": "Google + P&G · Baby Monitor & AI Sleep Coaching",
+    "tagline": "AI-powered personalized baby sleep-coaching devices solution",
+    "challenge": "AI-powered personalized baby sleep-coaching devices solution",
+    "challengeLines": [
+      "AI-powered personalized baby",
+      "sleep-coaching devices solution"
+    ],
+    "brief": [
+      "Lumi by Pampers is a smart baby monitoring ecosystem developed by Alphabet (Google Life Sciences / Verily) and Procter & Gamble—integrating a diaper-mounted sleep/activity sensor, nursery video monitor, and the central Lumi mobile app.",
+      "As UX Lead on product strategy and app experience—representing Google Life Sciences as UX point of contact with P&G partners—I led the pivot from a hardware-centric tracker to an AI-powered sleep-centric coaching platform, developing 10+ features for business evaluation and facilitating a cross-company workshop yielding 3 product narrative proposals.",
+      "Designed a 3-minute personalized sleep survey onboarding, an Insights tab with adaptive AI sleep schedules synced to the diaper patch, and curated growth-stage tutorials. Post-launch feedback exceeded expectations—lifting iOS ratings from below 3.0 to 4.7+/5 (300+ ratings) with 500+ growth purchases, inspiring P&G's next-gen roadmap."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Verily (Google Life Science)",
+          "Life Science Portfolio",
+          "Medical Device Team",
+          "P&G, Pampers, Lumi"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "2021 – 2022"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "UX Lead",
+          "Strategy & App experience",
+          "Hardware + Software Design",
+          "Sleep-Coaching Model Training",
+          "Vision Workshop Facilitation"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "P&G",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/pg.png"
+      },
+      {
+        "alt": "Verily",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/verily_color.png"
+      },
+      {
+        "alt": "Google",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/google.png"
+      }
+    ]
+  },
+  {
+    "id": "capture-2025-rental-camera-system-on-moo",
+    "slug": "capture-2050",
+    "title": "Capture 2050",
+    "subtitle": "Rental Camera System on Moon · Space Camera Design",
+    "tagline": "Designing the lens through which we will remember our first lunar vacations",
+    "challenge": "Designing the lens through which we will remember our first lunar vacations",
+    "challengeLines": [
+      "Designing the lens through",
+      "which we will remember our",
+      "first lunar vacations"
+    ],
+    "brief": [
+      "Speculating on 2050 after commercial space tourism has matured into lunar tours, space walks, and Apollo 11 Memorial visits, CAPTURE 2050 is a consumer space camera and automated rental service built around lunar conditions and gloved usability.",
+      "The hardware features a concave optical viewfinder, a laser preview button to gauge framing scale before shooting, NASA paint-like foaming thermal insulation for extreme lunar temperatures, wireless electromagnetic charging, and 50 GB/s Li-Fi visible-light data transfer.",
+      "Because travelers would rarely purchase an expensive space camera for a 7-day trip, CAPTURE pairs with an automated rental booth near lunar exit hallways—guests borrow a unit before exploring, return it safely outside the hostel, and receive all photos automatically sent to their personal devices."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Capture 2050 Vision Team"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "June 2017"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Product Design",
+          "Future & Technology",
+          "Speculative Design"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "google-network-planner",
+    "slug": "google-network-planner",
+    "title": "Google Network Planner",
+    "subtitle": "Web-Based Network Planning Tool · Google Fi & Cloud",
+    "tagline": "Accurate, fast, easy-to-use network planning over a web browser",
+    "challenge": "Accurate, fast, easy-to-use network planning over a web browser",
+    "challengeLines": [
+      "Accurate, fast, easy-to-use",
+      "network planning over a web browser"
+    ],
+    "brief": [
+      "Google Network Planner—incubated within Google Fi and powered by Google Cloud—is a web-based tool enabling network engineers to design wireless network coverage using integrated Google geospatial data, digital twins, and advanced signal propagation models directly over a browser.",
+      "Working with internal Google PMs, designers, and software developers through Dubberly Design Office, I collaborated cross-functionally to design and ship end-to-end user experiences for the platform's Report features.",
+      "I developed User Conceptual Models to crystallize product opportunities and remap the information architecture, conducted heuristic reviews of core UX workflows to improve user comprehension, and created rapid prototypes for usability testing and concept validation."
+    ],
+    "metaLeft": [
+      {
+        "label": "Design & Team",
+        "items": [
+          "Google Fi Network Planner Team",
+          "Dubberly Design Office"
+        ]
+      },
+      {
+        "label": "Special Credited",
+        "items": [
+          "Hugh Dubberly",
+          "Sean Durham",
+          "Josh Williams",
+          "Ketki Agashe"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "2020 – 2021"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Interaction Design",
+          "End-to-End Report Feature UX",
+          "User Conceptual Modeling & IA",
+          "Heuristic Review",
+          "Rapid Prototyping & Validation"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "Google",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/google.png"
+      },
+      {
+        "alt": "Dubberly Design Office",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/ddo.png"
+      }
+    ]
+  },
+  {
+    "id": "m-ing-foldable-ming-style-armchair",
+    "slug": "m-ing",
+    "title": "M-ing",
+    "subtitle": "Foldable Ming Style Armchair",
+    "tagline": "Fold four centuries of Ming dynasty heritage into modern urban living",
+    "challenge": "Fold four centuries of Ming dynasty heritage into modern urban living",
+    "challengeLines": [
+      "Fold four centuries of Ming dynasty",
+      "heritage into modern urban living"
+    ],
+    "brief": [
+      "Ming dynasty furniture marks a pinnacle of East Asian design celebrated for clean lines, simplicity, and purposeful joinery—yet in contemporary urban homes with limited personal space, traditional Chinese furniture has largely disappeared or become unapproachable boutique pieces.",
+      "M-ING preserves the iconic Ming 'no-waist-beam' circle chair vocabulary—inspired by ancient Chinese timber architecture with wooden bolts, cylindrical columns, and gooseneck armrests—while reinterpreting the upper horizontal bar as the fixing axis for a flat-folding structure.",
+      "Balancing structural stability with authentic Ming proportions required 13 full-scale iterations, pairing plastic water-pipe physical prototypes with simultaneous 3D CAD revisions to bring traditional Chinese craftsmanship back into modern everyday life."
+    ],
+    "metaLeft": [
+      {
+        "label": "Designer",
+        "items": [
+          "Wilson Wu"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "May 2018"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Furniture Design",
+          "Video Making",
+          "3D CAD & Prototyping"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "fold-fire-extinguisher",
+    "slug": "fold",
+    "title": "FOLD",
+    "subtitle": "Fire Extinguisher for Modern Homes",
+    "tagline": "Bridging the gap between domestic aesthetics and emergency preparedness",
+    "challenge": "Bridging the gap between domestic aesthetics and emergency preparedness",
+    "challengeLines": [
+      "Bridging the gap between",
+      "domestic aesthetics and",
+      "emergency preparedness"
+    ],
+    "brief": [
+      "Because fire extinguishers aren't everyday objects and clash visually with residential interiors, most households don't own one—leaving people unprepared in the frantic first seconds of a home fire to grab, unlock, and aim a conventional unit correctly.",
+      "FOLD rethinks both domestic integration and intuitive operation: adopting clean rectilinear geometry suited to modern rectangular homes while using color-visibility and psychology research to keep high-chroma red as the instant universal emergency cue.",
+      "Guided by international clean-agent Halon-replacement standards, FOLD replaces confusing pull-pins with one intuitive 'FOLD IT' motion—simply lift the upper handle, fold it down to release the safety lock, aim at the fire source, and pull the trigger."
+    ],
+    "metaLeft": [
+      {
+        "label": "Designer",
+        "items": [
+          "Wilson Wu"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "June 2016"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Product Design",
+          "Color & Visibility Research",
+          "Ergonomics & Form Study"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "trend-micro-mac-os-user-interface-design",
+    "slug": "tmui",
+    "title": "TMUI",
+    "subtitle": "Trend Micro Mac OS User Interface Design System",
+    "tagline": "Speed up the process of UX developing",
+    "challenge": "Speed up the process of UX developing",
+    "challengeLines": [
+      "Speed up the process",
+      "of UX developing"
+    ],
+    "brief": [
+      "Established the Trend Micro UI Guidelines and Mac OS User Interface Kit within Trend Micro's Human Interface Engineering team to accelerate product design and engineering velocity across multiple consumer cybersecurity products on macOS.",
+      "Partnering with the consumer XFN teams, I developed the foundation of Trend Micro's macOS component library—standardizing typography, color tokens, core controls, layouts, and visual specifications so cross-product design teams can reference, reuse, and scale a consistent user experience."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Trend Micro Inc.",
+          "Human Interface Engineering",
+          "Department"
+        ]
+      },
+      {
+        "label": "Special Credits",
+        "items": [
+          "Kev Chang",
+          "Per Chen"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "June 2019"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Design Strategy",
+          "Visual Design",
+          "User Interface Design"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "Trend Micro",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/trend_micro.png"
+      }
+    ],
+    "heroImg": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/TMUI_subpage_hero.jpg"
+  },
+  {
+    "id": "brainstorming-2016",
+    "slug": "brainstorming-2016",
+    "title": "BrainSTORMing 2016",
+    "subtitle": "SCID Summer Design Workshop Art Direction",
+    "tagline": "Trust your crazy ideas to guide humanity forward",
+    "challenge": "Trust your crazy ideas to guide humanity forward",
+    "challengeLines": [
+      "Trust your crazy ideas to",
+      "guide humanity forward"
+    ],
+    "brief": [
+      "Founded in 2004, Shih Chien University's Department of Industrial Design Summer Camp lets high school students experience the full product design process. Leading the Visual Design Team, I lead a 8 person team to built the 2016 visual identity around the camp's original theme storyline.",
+      "The narrative centers on six departments inside the mind—Executive, Cogitation, Sense, Memory, Emotion, and Subconscious—following a boy who loses his Emotion department after a concussion and embarks on a creative journey to feel again.",
+      "Crafting a dual-set identity: a dark, neon night-mood palette for pre-announcement teasers transitioning to bold, high-contrast bright visuals across official posters, website, main/support logo lockups, typography, and camp applications."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Shih Chien University",
+          "Department of Industrial Design",
+          "2026 BrainSTORMing Arts Team"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "June 2016"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Lead of Visual Design Team",
+          "Visual Identity Design",
+          "Art Direction",
+          "Campaign & Collateral Design"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "huafan-university-maker-center",
+    "slug": "huafan-maker-center",
+    "title": "Huafan University Maker Center",
+    "subtitle": "Interior & Color Scheme Design · DHHstudio",
+    "tagline": "Design the collective spark where minds meet and make",
+    "challenge": "Design the collective spark where minds meet and make",
+    "challengeLines": [
+      "Design the collective spark",
+      "where minds meet and make"
+    ],
+    "brief": [
+      "Created during my 2016 summer design internship at Dong Hai Hospital Design Studio (DHHstudio), a Taiwanese design studio transformed from a 60-year-old community hospital dedicated to locally rooted spatial, industrial, and social design.",
+      "I supported the spatial layout and interior color scheme plan for Huafan University's Maker Center—exploring how architectural warmth, natural daylight, and vibrant color-zoned surfaces define making, prototyping, and community gathering zones where students meet and create together."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Dong Hai Hospital Design Studio",
+          "Huafan University"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "Jun – Aug 2016"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Spatial Design",
+          "Interior Color Scheme Design",
+          "Scale Model Prototyping"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "the-stage-virtual-designer-exhibition-ev",
+    "slug": "the-stage",
+    "title": "The Stage",
+    "subtitle": "Virtual Design Exhibition and Career Fair for Young Designers",
+    "tagline": "Curate a boundless virtual design event that connects designers with industry",
+    "challenge": "Curate a boundless virtual design event that connects designers with industry",
+    "challengeLines": [
+      "Curate a boundless virtual",
+      "design event that connects",
+      "designers with industry"
+    ],
+    "brief": [
+      "When the 2020 COVID-19 outbreak triggered widespread cancellations of thesis shows, job fairs, and meet-ups, fresh graduate designers lost vital opportunities to share their portfolios and connect with industry recruiters and design peers.",
+      "Drawing on my past exhibition curation experience, I learned Unity from scratch as an independent side project to research, design, and prototype a boundless virtual design exhibition and career fair venue.",
+      "The Stage spans six dedicated spaces: an Entrance reception area, an interactive Exhibition Area where designers import 3D projects, a Tri-stage for live and automatically archived talks, a Creativity Hall for keynotes and awards, a sunlit Networking Forest for coffee chats and interviews, and a Career Fair with company recruiter booths."
+    ],
+    "metaLeft": [
+      {
+        "label": "Designer",
+        "items": [
+          "Wilson Wu"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "May 2020"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Unity Prototype / Code",
+          "User Experience Design",
+          "Exhibition Curate",
+          "Exhibition Design"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "preview",
+    "slug": "preview",
+    "title": "PreView",
+    "subtitle": "The Ultimate Entertainment Explorer",
+    "tagline": "Navigate young adults from overwhelming options on streaming platforms.",
+    "challenge": "Navigate young adults from overwhelming options on streaming platforms.",
+    "challengeLines": [
+      "Navigate young adults from",
+      "overwhelming options on",
+      "streaming platforms."
+    ],
+    "brief": [
+      "With 92% of U.S. college students on Netflix alongside Disney+, YouTube, and other streaming services, investigating how young adults choose entertainment revealed a recurring pattern: viewers spend ages browsing endless menus, grow overwhelmed by choice, and give up by rewatching familiar shows.",
+      "Guided by the insight that discovery should work like tasting ice cream samples before buying—shorter, lighter, and anchored in familiar tastes—PreView matches users with new movies and shows through short, light sneak-peek clips drawn from genres, casts, or moods they already enjoy.",
+      "Users swipe up on clips for cast and show info, curate personal 'channels' like music playlists, follow the latest entertainment trends, and identify unknown titles through video or image search."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "PreView UX"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "Dec 2020"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Founding UX Designer",
+          "Design Research",
+          "Design Strategy",
+          "User Experience Design",
+          "User Interface Design",
+          "Visual Design"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "scid-ux-lab-automobile-augmented-reality",
+    "slug": "automobile-ar",
+    "title": "Automobile-AR",
+    "subtitle": "SCID UX Lab · Best Location for Automotive HUD via Eye-Tracking",
+    "tagline": "Evaluate optimal head-up display placement for driving safety using eye tracking",
+    "challenge": "Evaluate optimal head-up display placement for driving safety using eye tracking",
+    "challengeLines": [
+      "Evaluate optimal head-up display",
+      "placement for driving safety",
+      "using eye tracking"
+    ],
+    "brief": [
+      "Conducted at Shih Chien University's SCID Design Psychology Lab with collaborator Jie-Hao Kuo under Prof. Chen-Hui Lu, Ph.D., this study investigated the optimal placement of add-on Automotive Head-Up Displays (HUDs) and their impact on driver gaze and attention.",
+      "Using a Dual-Task driving simulation with a Tobii eye-tracker, participants drove a racing simulation while verbally reporting random numbers over 60 shown on simulated HUDs across three windshield positions—left (A-pillar), middle (above dashboard), and right (above center console)—compared against a no-HUD baseline.",
+      "Fixation heatmaps, collision rates, and display comprehension scores proved the left A-pillar position achieved the lowest visual scatter and strongest driving performance—while the right position performed worst—establishing empirical design guidance for future Auto-AR displays."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Shih Chien University",
+          "Design Psychology Lab"
+        ]
+      },
+      {
+        "label": "Special Credited",
+        "items": [
+          "Wilson Wu",
+          "Jie-Hao Kuo",
+          "Chen-Hui Lu, Ph.D. (Advisor)",
+          "SCID Design Psychology Lab"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "Jan 2018"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Researcher",
+          "Dual-Task Experiment Design",
+          "Tobii Eye-Tracking Study",
+          "Data Analysis"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "debut-crowdfunding-platform-for-niche-fa",
+    "slug": "debut",
+    "title": "Debut",
+    "subtitle": "Crowdfunding Platform for Niche Fashion",
+    "tagline": "Unleash the next generation of niche fashion through community-driven crowdfunding",
+    "challenge": "Unleash the next generation of niche fashion through community-driven crowdfunding",
+    "challengeLines": [
+      "Unleash the next generation of",
+      "niche fashion through",
+      "community-driven crowdfunding"
+    ],
+    "brief": [
+      "Built around the concept 'Fashion × Crowdfunding × Incubator,' Debut is a dedicated fashion platform created with Jason Yao to foster direct connections between niche fashion providers and audiences seeking original style.",
+      "Debut serves simultaneously as a crowdfunding platform helping niche fashion creators and enthusiasts find one another, and as an incubator empowering junior fashion designers and small independent studios to launch their own brands and realize their creative ambition.",
+      "For young designers and small studios, Debut unleashes creative independence while refining the niche fashion discovery and hunting experience for consumers."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Debut UX"
+        ]
+      },
+      {
+        "label": "Special Credited",
+        "items": [
+          "Wilson Wu",
+          "Jason Yao"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "Dec 2019"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Research",
+          "Art Direction and Branding",
+          "User Experience Design",
+          "Service Design"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "the-new-school-of-san-francisco-equity-s",
+    "slug": "nssf",
+    "title": "The New School of San Francisco",
+    "subtitle": "Equity School Calendar and Remote Learning · CCA Social Lab",
+    "tagline": "Alleviate the academic summer drop-off by redesigning the school schedule",
+    "challenge": "Alleviate the academic summer drop-off by redesigning the school schedule",
+    "challengeLines": [
+      "Alleviate the academic summer",
+      "drop-off by redesigning",
+      "the school schedule"
+    ],
+    "brief": [
+      "Working pro bono as a Design Consultant with The New School of San Francisco (NSSF) through California College of the Arts' MDes Social Lab, our team investigated how academic time structures impact educational equity and the 'summer slide'—where students with less access to summer programs experience disproportionate learning loss.",
+      "Collaborating closely with NSSF, Shernice Lazare, teachers, and families under advisors Kristian Simsarian and Susan Worthman, we examined family schedules, student engagement, and pandemic-era remote learning barriers.",
+      "We co-designed a balanced year-round academic calendar to maintain learning continuity alongside supportive remote learning onboarding and take-home learning packages, supporting NSSF's balanced calendar implementation for the 2021–2022 school year."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "New School San Francisco",
+          "California College of the Arts",
+          "Social Lab Team Nu"
+        ]
+      },
+      {
+        "label": "Special Credited",
+        "items": [
+          "Kush Dave",
+          "Tess Hannel",
+          "Monica Poddar",
+          "Zi Wang",
+          "Kristian Simsarian",
+          "Susan Worthman",
+          "Nathan Shedroff"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "Feb – Dec 2020"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Design Consultant",
+          "Service Design",
+          "Design Research",
+          "Co-Design Workshops",
+          "Calendar & Remote Onboarding"
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "alt": "California College of the Arts",
+        "src": "https://raw.githubusercontent.com/shunweiwilson/image-storage/main/logos/cca.png"
+      }
+    ]
+  },
+  {
+    "id": "fye-fact-check-ai-agent",
+    "slug": "fye",
+    "title": "Project Fye",
+    "subtitle": "Fact-Check AI-Agent for Older Adults Countering Information Bubbles",
+    "tagline": "Empowering older adults to navigate the noise of the digital information bubble",
+    "challenge": "Empowering older adults to navigate the noise of the digital information bubble",
+    "challengeLines": [
+      "Empowering older adults to",
+      "navigate the noise of the",
+      "digital information bubble"
+    ],
+    "brief": [
+      "Using AARP's definition of seniors (60+), we interviewed 6 socially active older adults and 2 senior experts to understand how algorithmic information bubbles shape online news habits and how seniors evaluate truth and authenticity.",
+      "Research revealed that older adults felt overwhelmed by the volume of online claims, preferred offline conversations despite family peer pressure online, and encountered subtle ageism when tech services treated everyone over 60 as one group.",
+      "We designed FYE, a fact-checking AI chatbot added like a friend inside the messaging platforms seniors already use. When users encounter a questionable forwarded news link, they simply forward it to FYE—which cross-references sources in the background and returns a clear verification report alongside supporting evidence and diverse perspectives."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "California College of the Arts",
+          "Team WIP"
+        ]
+      },
+      {
+        "label": "Special Credited",
+        "items": [
+          "Wilson Wu",
+          "Purva Takkar",
+          "Wiryan Tirtarahardja",
+          "Jenn Jiang",
+          "Barry Kratz",
+          "Gretchen Addi"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "May 2020"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Design Research",
+          "User Experience Design",
+          "User Interface Design",
+          "Prototyping",
+          "System Modeling",
+          "Service Blueprint"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "shou-gan-2015-scid-design-exhibition-art",
+    "slug": "shou-gan",
+    "title": "Shou-gan “收乾”",
+    "subtitle": "2015 SCID Design Exhibition Art Direction",
+    "tagline": "“收乾”: The art of distilling chaotic thoughts into harmonious design",
+    "challenge": "“收乾”: The art of distilling chaotic thoughts into harmonious design",
+    "challengeLines": [
+      "“收乾”: The art of distilling",
+      "chaotic thoughts into",
+      "harmonious design"
+    ],
+    "brief": [
+      "In Mandarin, '收乾' (shou-gan) refers both to a cooking reduction that lets ingredients absorb flavor until concentrated, and to 'sorting out'—symbolizing concluding and elevating a freshman year of studio experiments at Shih Chien University Industrial Design.",
+      "Leading the Visual Design Team, I composed the identity from two color systems and geometric quadrants representing the exhibition's two core courses: light green embodying the vitality and experimental installation courage of Design Fundamentals, and light blue representing the rational logic, technical drawing, and model-making foundations of Simulating Construction.",
+      "Applied the identity across main/project logo lockups, color and type guides, area posters, on-site exhibition graphics, and dual-film transparent invitation cards where overlaying both films lets visitors experience the union of innovation and logic."
+    ],
+    "metaLeft": [
+      {
+        "label": "Team",
+        "items": [
+          "Shih Chien University",
+          "Department of Industrial Design",
+          "Shou-gan Visual Team"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "June 2015"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Art Direction",
+          "Lead Visual Design",
+          "Visual Identity Design",
+          "Exhibition Design & Curation",
+          "Print & Invitation Design"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "pleasure-art-sculpture",
+    "slug": "pleasure",
+    "title": "Pleasure",
+    "subtitle": "Experimental Art Sculpture · 1:1 Self-Portrait",
+    "tagline": "It’s my pleasure",
+    "challenge": "It’s my pleasure",
+    "challengeLines": [
+      "It’s my pleasure"
+    ],
+    "brief": [
+      "Created as a life-sized 200 × 150 cm experimental installation ('一比一'), Pleasure is a journey of self-dialogue—portraying the inner self at 1:1 scale while solving the structural challenge of supporting massive mixed-material elements.",
+      "Tracing the emotional state of pleasure back to the childhood memory of diving into a colorful ball pit—the joyful hurricane every kid wants to leap into—I paired vibrant sponge spheres and plastic ball-pit balls with an elastic-steel structural armature.",
+      "Built to radiate happiness and optimism spontaneously like a lighthouse illuminating its surroundings, the project spanned concept drawings, full-scale mixed-material fabrication, and a 59.4 × 84.1 cm exhibition poster."
+    ],
+    "metaLeft": [
+      {
+        "label": "Artist",
+        "items": [
+          "Wilson Wu"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "Mar 2015"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Experiment Artwork",
+          "Structural Fabrication",
+          "Mixed Material (200×150 cm)",
+          "Concept Drawing & Poster"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "mickle-experimental-lighting",
+    "slug": "mickle",
+    "title": "Mickle",
+    "subtitle": "Experimental Lighting · Taiwan Night Market Study",
+    "tagline": "Every little makes a mickle",
+    "challenge": "Every little makes a mickle",
+    "challengeLines": [
+      "Every little makes a mickle"
+    ],
+    "brief": [
+      "Inspired by observations of the clustering effect in Taiwan's night market culture, Mickle ('旅見') translates the reflection that 'every great thing is nothing but a lot of little ones' into an experimental sculptural light.",
+      "Using ubiquitous disposable plastic cups from Taiwan's night markets as the single modular unit, the central structural challenge was finding how to join hundreds of inconspicuous cups into a coherent, self-supporting form.",
+      "By stringing the cups along woven elastic steel and utilizing the natural angle of each cup wall, the 40 × 48 × 60 cm piece blossoms into a radiant cloud-shaped structure—amplified by warm internal light to embody 'many a little makes a mickle.'"
+    ],
+    "metaLeft": [
+      {
+        "label": "Artist",
+        "items": [
+          "Wilson Wu"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "May 2015"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Experiment Artwork",
+          "Lighting Structure",
+          "Mixed Material (40×48×60 cm)"
+        ]
+      }
+    ],
+    "logos": []
+  },
+  {
+    "id": "6-locomotion-experimental-mobility",
+    "slug": "6-locomotion",
+    "title": "6, Locomotion",
+    "subtitle": "Experimental Human-Powered Mobility Device",
+    "tagline": "Rethinking the wheel by studying the survival strategies of the insect world",
+    "challenge": "Rethinking the wheel by studying the survival strategies of the insect world",
+    "challengeLines": [
+      "Rethinking the wheel by studying",
+      "the survival strategies of the",
+      "insect world"
+    ],
+    "brief": [
+      "An experimental human-powered mobility device ('移動裝置') combining mechanical structure, load-bearing balance, and human ergonomics—questioning what happens across ten meters of movement to reinterpret locomotion from first principles.",
+      "Studying how insects walk steadily across hostile terrain after tens of millions of years of evolution, the mechanism mimics their alternating tripod gait: three feet (front and rear on one side, middle on the opposite side) form a stable triangular bracket while the opposing three semicircular legs advance.",
+      "Driven entirely by synchronized hand force, the opposite semicircular legs maintain at least three points of ground contact at all times—demonstrating terrain-crossing potential across sand, grass, mud, slopes, stairs, water, and rubble where wheeled robots fail."
+    ],
+    "metaLeft": [
+      {
+        "label": "Artist",
+        "items": [
+          "Wilson Wu"
+        ]
+      },
+      {
+        "label": "Time",
+        "items": [
+          "June 2015"
+        ]
+      }
+    ],
+    "metaRight": [
+      {
+        "label": "Role / Contribution",
+        "items": [
+          "Experiment Artwork",
+          "Mechanical Structure",
+          "Bio-Inspired Prototyping"
+        ]
+      }
+    ],
+    "logos": []
+  }
+]
