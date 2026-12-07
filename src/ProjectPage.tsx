@@ -122,7 +122,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center rounded-full border-2 border-[#111111] px-[22px] py-[6px] text-[16px] font-medium leading-[1.75] text-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
     >
-      Learn more
+      View project details →
     </a>
   ) : (
     <button
@@ -130,7 +130,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
       onClick={onLearnMore}
       className="inline-flex items-center justify-center rounded-full border-2 border-[#111111] px-[22px] py-[6px] text-[16px] font-medium leading-[1.75] text-[#111111] hover:bg-[#111111] hover:text-white transition-colors cursor-pointer"
     >
-      Learn more
+      View project details →
     </button>
   );
 
