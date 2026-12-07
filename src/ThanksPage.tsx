@@ -136,7 +136,7 @@ export const ThanksPage: React.FC<ThanksPageProps> = ({ onBack, onOpenThanks }) 
           {/* Phase 2 — Simultaneous 6-Column Name Grid */}
           <section
             aria-label="People thanked"
-            className="mt-16 md:mt-24 pt-12 md:pt-16 border-t border-[#111111]"
+            className="mt-16 md:mt-24"
           >
             <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-6 gap-y-5 sm:gap-y-6">
               {NAME_SCHEDULES.map(({ name, staggerMs, durationMs }) => {
