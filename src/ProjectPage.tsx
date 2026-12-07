@@ -145,7 +145,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
                 {page.title}
               </h1>
               {page.tagline && (
-                <p className="text-[16px] leading-[1.45] text-[#111111] md:w-[310px] md:shrink-0 md:text-right">
+                <p className="text-[16px] leading-[1.45] text-[#111111] md:w-[310px] md:shrink-0 md:text-right whitespace-pre-line text-balance">
                   {page.tagline}
                 </p>
               )}
@@ -177,7 +177,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
                   <h2 className="text-[20px] font-medium leading-[1.2] tracking-normal text-[#111111]">
                     Challenge
                   </h2>
-                  <p className="text-[22px] sm:text-[24px] leading-[1.52] tracking-[-0.0048em] font-normal text-[#111111]">
+                  <p className="text-[22px] sm:text-[24px] leading-[1.52] tracking-[-0.0048em] font-normal text-[#111111] whitespace-pre-line text-balance">
                     <span
                       className="px-[2px] py-[2px]"
                       style={{
