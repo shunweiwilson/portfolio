@@ -3,6 +3,7 @@ import React, { useEffect, useState } from 'react';
 interface SanFranciscoTime {
   hour: string;
   minute: string;
+  second: string;
   dayPeriod: string;
   offset: string;
   key: string;
@@ -13,11 +14,13 @@ const getSanFranciscoTime = (date: Date): SanFranciscoTime => {
     timeZone: 'America/Los_Angeles',
     hour: '2-digit',
     minute: '2-digit',
+    second: '2-digit',
     hour12: true,
   }).formatToParts(date);
 
   const hour = timeParts.find((p) => p.type === 'hour')?.value ?? '12';
   const minute = timeParts.find((p) => p.type === 'minute')?.value ?? '00';
+  const second = timeParts.find((p) => p.type === 'second')?.value ?? '00';
   const dayPeriod = (timeParts.find((p) => p.type === 'dayPeriod')?.value ?? 'AM').toUpperCase();
 
   let offset = 'GMT-8';
@@ -46,9 +49,10 @@ const getSanFranciscoTime = (date: Date): SanFranciscoTime => {
   return {
     hour,
     minute,
+    second,
     dayPeriod,
     offset,
-    key: `${hour}:${minute} ${dayPeriod} ${offset}`,
+    key: `${hour}:${minute}:${second} ${dayPeriod} ${offset}`,
   };
 };
 
@@ -62,7 +66,7 @@ export const SanFranciscoClock: React.FC = () => {
     };
 
     sync();
-    const interval = window.setInterval(sync, 1000);
+    const interval = window.setInterval(sync, 250);
     return () => window.clearInterval(interval);
   }, []);
 
@@ -71,17 +75,13 @@ export const SanFranciscoClock: React.FC = () => {
       href="https://www.google.com/maps/search/?api=1&query=San+Francisco%2C+CA"
       target="_blank"
       rel="noopener noreferrer"
-      className="link-underline hover:text-white transition-colors inline-flex items-baseline gap-1.5 whitespace-nowrap"
+      className="link-underline hover:text-white transition-colors whitespace-nowrap"
     >
-      <span>San Francisco, CA,</span>
+      San Francisco, CA,{' '}
       <span className="tabular-nums">
-        {time.hour}
-        <span aria-hidden="true" className="motion-safe:animate-clock-colon">
-          :
-        </span>
-        {time.minute} {time.dayPeriod}
-      </span>
-      <span>({time.offset})</span>
+        {time.hour}:{time.minute}:{time.second} {time.dayPeriod}
+      </span>{' '}
+      ({time.offset})
     </a>
   );
 };
