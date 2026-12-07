@@ -1015,7 +1015,6 @@ export default function App() {
   const [pathname, setPathname] = useState(() =>
     typeof window !== 'undefined' ? window.location.pathname : '/',
   );
-  const internalNavDepthRef = useRef(0);
   const homeScrollYRef = useRef<number | null>(null);
   const debugKeyTimesRef = useRef<number[]>([]);
 
@@ -1067,7 +1066,6 @@ export default function App() {
   useEffect(() => {
     const handleHashChange = () => setHash(window.location.hash);
     const handlePopState = () => {
-      internalNavDepthRef.current = Math.max(0, internalNavDepthRef.current - 1);
       setPathname(window.location.pathname);
       setHash(window.location.hash);
       setPasswordPromptData(null);
@@ -1121,7 +1119,6 @@ export default function App() {
     if (pathname === '/') {
       homeScrollYRef.current = window.scrollY;
     }
-    internalNavDepthRef.current += 1;
     const nextPath = `/project/${slug}`;
     window.history.pushState({ fromHome: pathname === '/' }, '', nextPath);
     setPathname(nextPath);
@@ -1138,7 +1135,6 @@ export default function App() {
     if (pathname === '/') {
       homeScrollYRef.current = window.scrollY;
     }
-    internalNavDepthRef.current += 1;
     window.history.pushState({ fromHome: pathname === '/' }, '', '/thanks');
     setPathname('/thanks');
     setHash('');
@@ -1147,7 +1143,6 @@ export default function App() {
   };
 
   const navigateHome = (sectionHash?: string) => {
-    internalNavDepthRef.current += 1;
     const targetUrl = sectionHash ? `/${sectionHash}` : '/';
     window.history.pushState(null, '', targetUrl);
     setPathname('/');
@@ -1161,14 +1156,6 @@ export default function App() {
     } else {
       window.scrollTo({ top: 0, behavior: 'auto' });
     }
-  };
-
-  const handleBackFromSubpage = () => {
-    if (internalNavDepthRef.current > 0 && window.history.length > 1) {
-      window.history.back();
-      return;
-    }
-    navigateHome();
   };
 
   if (hash === '#edit' || hash === '#add') {
@@ -1204,12 +1191,11 @@ export default function App() {
       <Header isSubpage={isProjectRoute || isThanksRoute} onNavigateHome={navigateHome} />
 
       {isThanksRoute ? (
-        <ThanksPage onBack={handleBackFromSubpage} onOpenThanks={openThanks} />
+        <ThanksPage onOpenThanks={openThanks} />
       ) : resolvedProject ? (
         <ProjectPage
           project={resolvedProject.project}
           page={resolvedProject.page}
-          onBack={handleBackFromSubpage}
           onLearnMore={() =>
             setPasswordPromptData({
               title: resolvedProject.page.title,

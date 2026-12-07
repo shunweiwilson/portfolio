@@ -25,7 +25,6 @@ const TOTAL_ANIM_MS =
   GRID_START + Math.max(...NAME_SCHEDULES.map((s) => s.staggerMs + s.durationMs)) + 60;
 
 interface ThanksPageProps {
-  onBack: () => void;
   onOpenThanks: () => void;
 }
 
@@ -34,7 +33,7 @@ const getInitialReducedMotion = () => {
   return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
 };
 
-export const ThanksPage: React.FC<ThanksPageProps> = ({ onBack, onOpenThanks }) => {
+export const ThanksPage: React.FC<ThanksPageProps> = ({ onOpenThanks }) => {
   const [elapsed, setElapsed] = useState<number>(() =>
     getInitialReducedMotion() ? TOTAL_ANIM_MS : 0,
   );
@@ -79,24 +78,8 @@ export const ThanksPage: React.FC<ThanksPageProps> = ({ onBack, onOpenThanks }) 
 
   return (
     <>
-      <main className="min-h-screen bg-white text-[#111111] pt-[100px] pb-24">
+      <main className="min-h-screen bg-white text-[#111111] pt-[108px] pb-24">
         <div className="max-w-[2560px] mx-auto px-6 2xl:px-12">
-          {/* Subtle Back Link */}
-          <div className="mb-10">
-            <a
-              href="/"
-              onClick={(e) => {
-                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
-                  e.preventDefault();
-                  onBack();
-                }
-              }}
-              className="inline-flex items-center gap-1 text-[16px] leading-[1.6] text-[#111111] hover:opacity-60 transition-opacity"
-            >
-              ← Back
-            </a>
-          </div>
-
           {/* Phase 1 — Giant Typed Intro (zero layout shift via invisible sizing layer) */}
           <section aria-label={`${LINE_1} ${LINE_2}`} className="relative">
             {/* Invisible height reservation so divider & name grid never jump while typing */}

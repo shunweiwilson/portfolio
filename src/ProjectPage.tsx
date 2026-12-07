@@ -92,7 +92,6 @@ export const resolveProjectRoute = (
 interface ProjectPageProps {
   project: ProjectItem;
   page: ProjectPageContent;
-  onBack: () => void;
   onLearnMore: () => void;
   onOpenThanks: () => void;
 }
@@ -100,7 +99,6 @@ interface ProjectPageProps {
 export const ProjectPage: React.FC<ProjectPageProps> = ({
   project,
   page,
-  onBack,
   onLearnMore,
   onOpenThanks,
 }) => {
@@ -136,24 +134,8 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
 
   return (
     <>
-      <main className="min-h-screen bg-white pt-[100px] pb-24 px-6 sm:px-8">
+      <main className="min-h-screen bg-white pt-[108px] pb-24 px-6 sm:px-8">
         <article className="max-w-[1080px] mx-auto w-full flex flex-col gap-8">
-          {/* Back Link */}
-          <div>
-            <a
-              href="/"
-              onClick={(e) => {
-                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
-                  e.preventDefault();
-                  onBack();
-                }
-              }}
-              className="inline-flex items-center gap-1 text-[16px] leading-[1.6] text-[#111111] hover:opacity-60 transition-opacity"
-            >
-              ← Back
-            </a>
-          </div>
-
           {/* Hero Head */}
           <header className="flex flex-col gap-2">
             <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3 md:gap-6">
