@@ -1,5 +1,6 @@
 import React from 'react';
 import type { ProjectItem } from './App';
+import { CompactFooter } from './CompactFooter';
 import projectPagesData from './data/projectPages.json';
 
 export interface ProjectMetaBlock {
@@ -88,15 +89,12 @@ export const resolveProjectRoute = (
   return null;
 };
 
-const SPECIAL_THANKS_TEXT =
-  'Thanks for opening my eyes to new stages of opportunity and strength. I am grateful for your guidance, support and kindness. Albert Wu • Anuprita Ranade • Ashley Kao • Austin Lin • Blake Terry • Bryna Tsai • Erik Lack • Federico Villa • Gina Hsu • Hugh Dubberly • Infinity*8 • JC Yeh • Joe Hines • Jonathan Grossman • Kev Chang • Kristine Yuen • Larika Mallier • Lulu Yang • Mahesh Kantheti • Manta Wu • MDes C5 • Megan Chang • Mumin Yu • Nathan Chiu • Patty Tseng • Pei Chen • Po-han Lin • Purva Takkar • Quen Ho • Sanuree Gomes • Sarah Ludwig • Seana Chang • Shannon Fong • Shivankit Sethi • Team Nü • Ting-yi Huang • Will Bates • Will Wu • Ying Ying Liu • Young-wei Huang';
-
 interface ProjectPageProps {
   project: ProjectItem;
   page: ProjectPageContent;
   onBack: () => void;
   onLearnMore: () => void;
-  onSecretClick: () => void;
+  onOpenThanks: () => void;
 }
 
 export const ProjectPage: React.FC<ProjectPageProps> = ({
@@ -104,7 +102,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
   page,
   onBack,
   onLearnMore,
-  onSecretClick,
+  onOpenThanks,
 }) => {
   const heroSrc = page.heroImg || project.img;
   const externalUrl = project.url && /^https?:\/\//i.test(project.url) ? project.url : '';
@@ -307,52 +305,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
         </article>
       </main>
 
-      {/* Compact Dark Contact Footer matching Figma 1:1 */}
-      <footer className="bg-[#111111] text-white pt-24 pb-8">
-        <div className="max-w-[2560px] mx-auto px-6 sm:px-8 2xl:px-12">
-          <div id="contact" className="mb-16 scroll-mt-24">
-            <h2 className="text-[clamp(2.5rem,6vw,5.25rem)] font-normal tracking-[-0.04em] text-white leading-[1.1em] text-left max-w-[1120px]">
-              If you are interested in learning more, let's connect and talk.
-            </h2>
-          </div>
-
-          <div className="border-t border-[#333333] pt-6 text-[#aaaaaa] text-sm sm:text-base flex flex-wrap items-center gap-x-2.5 gap-y-1">
-            <a
-              href="mailto:shunweiwilson@gmail.com"
-              className="link-underline hover:text-white transition-colors"
-            >
-              shunweiwilson@gmail.com
-            </a>
-            <span aria-hidden="true">|</span>
-            <a
-              href="https://www.linkedin.com/in/shunweiwilson/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="link-underline hover:text-white transition-colors"
-            >
-              LinkedIn
-            </a>
-            <span aria-hidden="true">|</span>
-            <span>
-              Appreciate your{' '}
-              <span onClick={onSecretClick} className="cursor-default">
-                patience
-              </span>
-              , as most of my projects are confidential
-            </span>
-            <span aria-hidden="true">|</span>
-            <span>Now we roll special thanks below</span>
-          </div>
-        </div>
-
-        {/* Special Thanks Marquee */}
-        <div className="w-full overflow-hidden border-t border-[#333333] py-4 mt-4 flex">
-          <div className="flex whitespace-nowrap animate-marquee text-[#aaaaaa] text-sm sm:text-base w-max">
-            <span className="pr-12">{SPECIAL_THANKS_TEXT}</span>
-            <span className="pr-12">{SPECIAL_THANKS_TEXT}</span>
-          </div>
-        </div>
-      </footer>
+      <CompactFooter onOpenThanks={onOpenThanks} />
     </>
   );
 };

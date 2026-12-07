@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Menu, X, ArrowLeft, ArrowRight } from 'lucide-react';
 import AddProject from './AddProject';
 import { ProjectPage, getProjectSlug, resolveProjectRoute } from './ProjectPage';
+import { ThanksPage } from './ThanksPage';
 import projectsData from './data/projects.json';
 
 // --- Shared Reusable Components ---
@@ -579,7 +580,13 @@ const clientData = [
   ] }
 ];
 
-function Footer({ onSecretClick }: { onSecretClick: () => void }) {
+function Footer({ onOpenThanks }: { onOpenThanks: () => void }) {
+  const handleThanksClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    onOpenThanks();
+  };
+
   return (
     <footer id="about" className="bg-[#111111] text-white pt-24 pb-12 px-6 scroll-mt-[68px]">
       <div className="max-w-[2560px] mx-auto 2xl:px-12">
@@ -673,16 +680,12 @@ function Footer({ onSecretClick }: { onSecretClick: () => void }) {
         </FadeUp>
         
         {/* Credits */}
-        <div className="text-[#aaaaaa] text-base mb-0">
-          <a href="mailto:shunweiwilson@gmail.com" className="link-underline hover:text-white transition-colors">shunweiwilson@gmail.com</a> | <a href="https://www.linkedin.com/in/shunweiwilson/" target="_blank" rel="noopener noreferrer" className="link-underline hover:text-white transition-colors">LinkedIn</a> | Appreciate your <span onClick={onSecretClick} className="cursor-default">patience</span>, as most of my projects are confidential | Now we roll special thanks below
-        </div>
-      </div>
-
-      {/* News Ticker */}
-      <div className="w-full overflow-hidden border-t border-[#333333] py-4 mt-4 flex">
-        <div className="flex whitespace-nowrap animate-marquee text-[#aaaaaa] text-base w-max">
-          <span className="pr-12">Thanks for opening my eyes to new stages of opportunity and strength. I am grateful for your guidance, support and kindness. Albert Wu • Anuprita Ranade • Ashley Kao • Austin Lin • Blake Terry • Bryna Tsai • Erik Lack • Federico Villa • Gina Hsu • Hugh Dubberly • Infinity*8 • JC Yeh • Joe Hines • Jonathan Grossman • Kev Chang • Kristine Yuen • Larika Mallier • Lulu Yang • Mahesh Kantheti • Manta Wu • MDes C5 • Megan Chang • Mumin Yu • Nathan Chiu • Patty Tseng • Pei Chen • Po-han Lin • Purva Takkar • Quen Ho • Sanuree Gomes • Sarah Ludwig • Seana Chang • Shannon Fong • Shivankit Sethi • Team Nü • Ting-yi Huang • Will Bates • Will Wu • Ying Ying Liu • Young-wei Huang</span>
-          <span className="pr-12">Thanks for opening my eyes to new stages of opportunity and strength. I am grateful for your guidance, support and kindness. Albert Wu • Anuprita Ranade • Ashley Kao • Austin Lin • Blake Terry • Bryna Tsai • Erik Lack • Federico Villa • Gina Hsu • Hugh Dubberly • Infinity*8 • JC Yeh • Joe Hines • Jonathan Grossman • Kev Chang • Kristine Yuen • Larika Mallier • Lulu Yang • Mahesh Kantheti • Manta Wu • MDes C5 • Megan Chang • Mumin Yu • Nathan Chiu • Patty Tseng • Pei Chen • Po-han Lin • Purva Takkar • Quen Ho • Sanuree Gomes • Sarah Ludwig • Seana Chang • Shannon Fong • Shivankit Sethi • Team Nü • Ting-yi Huang • Will Bates • Will Wu • Ying Ying Liu • Young-wei Huang</span>
+        <div className="text-[#aaaaaa] text-base mb-0 flex flex-wrap items-center gap-x-2 gap-y-1">
+          <a href="mailto:shunweiwilson@gmail.com" className="link-underline hover:text-white transition-colors">shunweiwilson@gmail.com</a>
+          <span aria-hidden="true">|</span>
+          <a href="https://www.linkedin.com/in/shunweiwilson/" target="_blank" rel="noopener noreferrer" className="link-underline hover:text-white transition-colors">LinkedIn</a>
+          <span aria-hidden="true">|</span>
+          <a href="/thanks" onClick={handleThanksClick} className="link-underline hover:text-white transition-colors">Special Thanks</a>
         </div>
       </div>
     </footer>
@@ -1020,14 +1023,47 @@ export default function App() {
   const [pathname, setPathname] = useState(() =>
     typeof window !== 'undefined' ? window.location.pathname : '/',
   );
-  const cameFromHomeRef = useRef(false);
+  const internalNavDepthRef = useRef(0);
   const homeScrollYRef = useRef<number | null>(null);
+  const debugKeyTimesRef = useRef<number[]>([]);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setIsMeasuring(false);
         setPasswordPromptData(null);
+        debugKeyTimesRef.current = [];
+        return;
+      }
+
+      if (e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
+
+      const target = e.target as HTMLElement | null;
+      const tag = target?.tagName;
+      if (
+        tag === 'INPUT' ||
+        tag === 'TEXTAREA' ||
+        tag === 'SELECT' ||
+        target?.isContentEditable
+      ) {
+        return;
+      }
+
+      if (e.key.toLowerCase() === 'd') {
+        const now = Date.now();
+        const recent = debugKeyTimesRef.current.filter((t) => now - t < 700);
+        recent.push(now);
+        if (recent.length >= 3) {
+          debugKeyTimesRef.current = [];
+          setIsDebug((prev) => {
+            if (prev) setIsMeasuring(false);
+            return !prev;
+          });
+        } else {
+          debugKeyTimesRef.current = recent;
+        }
+      } else if (e.key.length === 1) {
+        debugKeyTimesRef.current = [];
       }
     };
     window.addEventListener('keydown', handleKeyDown);
@@ -1039,6 +1075,7 @@ export default function App() {
   useEffect(() => {
     const handleHashChange = () => setHash(window.location.hash);
     const handlePopState = () => {
+      internalNavDepthRef.current = Math.max(0, internalNavDepthRef.current - 1);
       setPathname(window.location.pathname);
       setHash(window.location.hash);
       setPasswordPromptData(null);
@@ -1056,13 +1093,14 @@ export default function App() {
     };
   }, []);
 
+  const isThanksRoute = /^\/thanks\/?$/i.test(pathname);
   const projectRouteMatch = pathname.match(/^\/project\/([^/]+)\/?$/i);
   const resolvedProject = projectRouteMatch
     ? resolveProjectRoute(projectRouteMatch[1], allProjects)
     : null;
   const isProjectRoute = Boolean(projectRouteMatch);
 
-  // Canonicalize legacy full-ID URLs (e.g. /project/quo-anonymous-std-ai-consultant -> /project/quo)
+  // Canonicalize legacy full-ID URLs (e.g. /project/quo-anonymous-std-ai-consultant -> /project/quo) and /thanks/
   useEffect(() => {
     if (resolvedProject && projectRouteMatch) {
       const canonicalPath = `/project/${resolvedProject.canonicalSlug}`;
@@ -1070,30 +1108,54 @@ export default function App() {
         window.history.replaceState(null, '', canonicalPath + window.location.hash);
         setPathname(canonicalPath);
       }
+    } else if (isThanksRoute && window.location.pathname !== '/thanks') {
+      window.history.replaceState(null, '', '/thanks' + window.location.hash);
+      setPathname('/thanks');
     }
-  }, [resolvedProject, projectRouteMatch]);
+  }, [resolvedProject, projectRouteMatch, isThanksRoute]);
 
   // Keep browser tab title aligned with active view
   useEffect(() => {
-    if (resolvedProject) {
+    if (isThanksRoute) {
+      document.title = 'Special Thanks | Wilson Wu';
+    } else if (resolvedProject) {
       document.title = `${resolvedProject.page.title} | Wilson Wu`;
     } else {
       document.title = 'Wilson Wu | Design';
     }
-  }, [resolvedProject]);
+  }, [isThanksRoute, resolvedProject]);
 
   const openProject = (slug: string) => {
-    cameFromHomeRef.current = true;
-    homeScrollYRef.current = window.scrollY;
+    if (pathname === '/') {
+      homeScrollYRef.current = window.scrollY;
+    }
+    internalNavDepthRef.current += 1;
     const nextPath = `/project/${slug}`;
-    window.history.pushState({ fromHome: true }, '', nextPath);
+    window.history.pushState({ fromHome: pathname === '/' }, '', nextPath);
     setPathname(nextPath);
     setHash('');
     setPasswordPromptData(null);
     window.scrollTo({ top: 0, behavior: 'auto' });
   };
 
+  const openThanks = () => {
+    if (isThanksRoute) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    if (pathname === '/') {
+      homeScrollYRef.current = window.scrollY;
+    }
+    internalNavDepthRef.current += 1;
+    window.history.pushState({ fromHome: pathname === '/' }, '', '/thanks');
+    setPathname('/thanks');
+    setHash('');
+    setPasswordPromptData(null);
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
   const navigateHome = (sectionHash?: string) => {
+    internalNavDepthRef.current += 1;
     const targetUrl = sectionHash ? `/${sectionHash}` : '/';
     window.history.pushState(null, '', targetUrl);
     setPathname('/');
@@ -1109,20 +1171,12 @@ export default function App() {
     }
   };
 
-  const handleBackFromProject = () => {
-    if (cameFromHomeRef.current && window.history.length > 1) {
-      cameFromHomeRef.current = false;
+  const handleBackFromSubpage = () => {
+    if (internalNavDepthRef.current > 0 && window.history.length > 1) {
       window.history.back();
       return;
     }
     navigateHome();
-  };
-
-  const toggleDebug = () => {
-    setIsDebug((prev) => {
-      if (prev) setIsMeasuring(false);
-      return !prev;
-    });
   };
 
   if (hash === '#edit' || hash === '#add') {
@@ -1155,13 +1209,15 @@ export default function App() {
 
       {isMeasuring && <RulerOverlay />}
 
-      <Header isSubpage={isProjectRoute} onNavigateHome={navigateHome} />
+      <Header isSubpage={isProjectRoute || isThanksRoute} onNavigateHome={navigateHome} />
 
-      {resolvedProject ? (
+      {isThanksRoute ? (
+        <ThanksPage onBack={handleBackFromSubpage} onOpenThanks={openThanks} />
+      ) : resolvedProject ? (
         <ProjectPage
           project={resolvedProject.project}
           page={resolvedProject.page}
-          onBack={handleBackFromProject}
+          onBack={handleBackFromSubpage}
           onLearnMore={() =>
             setPasswordPromptData({
               title: resolvedProject.page.title,
@@ -1171,7 +1227,7 @@ export default function App() {
               useTitleForModal: true,
             })
           }
-          onSecretClick={toggleDebug}
+          onOpenThanks={openThanks}
         />
       ) : isProjectRoute ? (
         <main className="min-h-[70vh] pt-[120px] pb-24 px-6 sm:px-8 flex items-center justify-center">
@@ -1203,7 +1259,7 @@ export default function App() {
             <Projects onOpenProject={openProject} />
             <Explore onOpenProject={openProject} />
           </main>
-          <Footer onSecretClick={toggleDebug} />
+          <Footer onOpenThanks={openThanks} />
         </>
       )}
 
