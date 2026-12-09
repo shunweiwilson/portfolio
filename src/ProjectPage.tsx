@@ -89,6 +89,21 @@ export const resolveProjectRoute = (
   return null;
 };
 
+/** Renders inline **bold** segments from Figma text runs without raw HTML injection. */
+const renderFormattedText = (text: string): React.ReactNode => {
+  if (!text.includes('**')) return text;
+  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  return parts.map((part, idx) =>
+    part.startsWith('**') && part.endsWith('**') && part.length > 4 ? (
+      <strong key={idx} className="font-bold">
+        {part.slice(2, -2)}
+      </strong>
+    ) : (
+      <React.Fragment key={idx}>{part}</React.Fragment>
+    ),
+  );
+};
+
 interface ProjectPageProps {
   project: ProjectItem;
   page: ProjectPageContent;
@@ -146,12 +161,14 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
               </h1>
               {page.tagline && (
                 <p className="text-[16px] leading-[1.45] text-[#111111] md:w-[310px] md:shrink-0 md:text-right whitespace-pre-line text-balance">
-                  {page.tagline}
+                  {renderFormattedText(page.tagline)}
                 </p>
               )}
             </div>
             {page.subtitle && (
-              <p className="text-[16px] leading-[1.6] text-[#333333]">{page.subtitle}</p>
+              <p className="text-[16px] leading-[1.6] text-[#333333]">
+                {renderFormattedText(page.subtitle)}
+              </p>
             )}
           </header>
 
@@ -187,7 +204,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
                         WebkitBoxDecorationBreak: 'clone',
                       }}
                     >
-                      {page.challenge}
+                      {renderFormattedText(page.challenge)}
                     </span>
                   </p>
                 </section>
@@ -200,7 +217,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
                     </h2>
                     <div className="flex flex-col gap-4 text-[16px] leading-[1.6] text-[#333333]">
                       {page.brief.map((para, idx) => (
-                        <p key={idx}>{para}</p>
+                        <p key={idx}>{renderFormattedText(para)}</p>
                       ))}
                     </div>
                   </section>
@@ -223,7 +240,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
                           </h3>
                           <ul className="space-y-0.5 text-[16px] leading-[1.6] text-[#333333]">
                             {block.items.map((item, i) => (
-                              <li key={i}>{item}</li>
+                              <li key={i}>{renderFormattedText(item)}</li>
                             ))}
                           </ul>
                         </section>
@@ -239,7 +256,7 @@ export const ProjectPage: React.FC<ProjectPageProps> = ({
                           </h3>
                           <ul className="space-y-0.5 text-[16px] leading-[1.6] text-[#333333]">
                             {block.items.map((item, i) => (
-                              <li key={i}>{item}</li>
+                              <li key={i}>{renderFormattedText(item)}</li>
                             ))}
                           </ul>
                         </section>
